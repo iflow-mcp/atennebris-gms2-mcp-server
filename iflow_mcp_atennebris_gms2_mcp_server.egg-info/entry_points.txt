@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp-atennebris-gms2-mcp-server = mcp_serv.mcp_server:main

@@ -1,0 +1,16 @@
+pyproject.toml
+./mcp_serv/__init__.py
+./mcp_serv/config.env
+./mcp_serv/gms2_parser.py
+./mcp_serv/mcp_server.py
+docs/README.md
+iflow_mcp_atennebris_gms2_mcp_server.egg-info/PKG-INFO
+iflow_mcp_atennebris_gms2_mcp_server.egg-info/SOURCES.txt
+iflow_mcp_atennebris_gms2_mcp_server.egg-info/dependency_links.txt
+iflow_mcp_atennebris_gms2_mcp_server.egg-info/entry_points.txt
+iflow_mcp_atennebris_gms2_mcp_server.egg-info/requires.txt
+iflow_mcp_atennebris_gms2_mcp_server.egg-info/top_level.txt
+mcp_serv/__init__.py
+mcp_serv/config.env
+mcp_serv/gms2_parser.py
+mcp_serv/mcp_server.py
